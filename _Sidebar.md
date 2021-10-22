@@ -1,3 +1,4 @@
+## [Home](Home)
 ## Setup
 * [Hardware Setup](Hardware-Setup)
 * [Software Installation](Software-Installation)
