@@ -5,4 +5,4 @@ cp config/main.cfg.default config/main.cfg
 ```
 
 using whatever editor tickles your fancy, set the GPIO pins to whatever you'd like
-NOTE: the default config maps to the GPIO pins as wired in the provided fritzing diagram (see [Hardware Setup](Hardware-Setup)
+NOTE: the default config maps to the GPIO pins as wired in the provided fritzing diagram (see [Hardware Setup](Hardware-Setup))
