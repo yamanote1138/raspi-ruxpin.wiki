@@ -1,1 +1,9 @@
-document hardware setup here
+## What You'll Need
+- Teddy Ruxpin
+- RaspberryPi 3 or 4 (probably works on earlier versions, but unverified)
+- Breadboard
+- jumpers
+- Sparkfun TB6612FNG H-Bridge Breakout
+
+## Wiring
+![Fritzing](fritzing.png)
