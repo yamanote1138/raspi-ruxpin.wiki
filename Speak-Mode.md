@@ -1,1 +1,1 @@
-document puppet mode
+document speak mode
