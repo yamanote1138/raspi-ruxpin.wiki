@@ -6,7 +6,7 @@
 ## Operation
 * [Starting and Stopping the Server](Starting-and-Stopping-the-Server)
 * [Puppet Mode](Puppet-Mode)
-* [Parrot Mode](Parrot-Mode)
+* [Speak Mode](Speak-Mode)
 * [Test CLI Utility](Test-CLI-Utility)
 ## Customization
 * [Adding Audio Files](Adding-Audio-Files)
