@@ -10,10 +10,10 @@ sudo apt-get install git
 
 ## setup ssh key in github (optional)
 ```sh
-ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+ssh-keygen -t ed25519 -C "your_email@example.com"
 ```
 ```sh
-cat ~/.ssh/id_rsa.pub
+cat ~/.ssh/id_ed25519.pub
 ```
 copy entire output of previous command
 navigate to `https://github.com/settings/keys`
@@ -37,4 +37,7 @@ sudo apt-get install python3-pip
 ```sh
 sudo pip3 install aiohttp
 sudo pip3 install python-socketio
+sudo pip3 install jinja2
+sudo pip3 install aiohttp-jinja2
+
 ```
