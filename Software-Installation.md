@@ -15,10 +15,10 @@ ssh-keygen -t ed25519 -C "your_email@example.com"
 ```sh
 cat ~/.ssh/id_ed25519.pub
 ```
-copy entire output of previous command
-navigate to `https://github.com/settings/keys`
-select "New SSH key"
-follow instructions from there...
+- copy entire output of previous command
+- navigate to [https://github.com/settings/keys](https://github.com/settings/keys)
+- select `New SSH key`
+- follow instructions from there...
 
 ## Clone repo
 ```sh
@@ -39,5 +39,4 @@ sudo pip3 install aiohttp
 sudo pip3 install python-socketio
 sudo pip3 install jinja2
 sudo pip3 install aiohttp-jinja2
-
 ```
