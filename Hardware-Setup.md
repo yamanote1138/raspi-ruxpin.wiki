@@ -6,4 +6,4 @@
 - Sparkfun TB6612FNG H-Bridge Breakout
 
 ## Wiring
-![Fritzing](https://github.com/yamanote1138/raspi-ruxpin/raw/master/fritzing.png)
+![Fritzing](https://github.com/yamanote1138/raspi-ruxpin/blob/main/fritzing.png)
