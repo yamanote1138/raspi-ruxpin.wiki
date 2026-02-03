@@ -1,1 +1,0 @@
-document speak mode
